@@ -10,6 +10,7 @@ import videoPageImage from "../../assets/images/videoPage.jpg";
 import thumbnailQueenOfSpades from "../../assets/images/TheQueenOfSpades.jpg";
 import thumbnailPrayer from "../../assets/images/Prayer.jpg";
 import thumbnailLittleWitch from "../../assets/images/TheLittleWitch.jpg";
+import thumbnailChaiki from "../../assets/images/Chaiki.jpg";
 import { useLanguage, translations } from "../../context/LanguageContext";
 
 const SLIDE_HEIGHT_DESKTOP = 360;
@@ -66,20 +67,25 @@ const VideoPage = () => {
 
   const videos = [
     {
-      src: "yzuiKpUkAjA",
+      href: "https://youtu.be/yzuiKpUkAjA",
       title: t.queenOfSpades,
       thumbnail: thumbnailQueenOfSpades,
     },
     {
-      src: "amyG_FqsvQE",
+      href: "https://youtu.be/amyG_FqsvQE",
       title: t.prayer,
       thumbnail: thumbnailPrayer,
     },
     {
-      src: "2jkXkHB8DbA",
+      href: "https://youtu.be/2jkXkHB8DbA",
       title: t.littleWitch,
       thumbnail: thumbnailLittleWitch,
       thumbnailClass: "thumbnailLittleWitch",
+    },
+    {
+      href: "https://vkvideo.ru/video-236508001_456239027",
+      title: t.seagulls,
+      thumbnail: thumbnailChaiki,
     },
   ];
 
@@ -187,16 +193,12 @@ const VideoPage = () => {
     isPointerDown.current = true;
   }, []);
 
-  const handlePointerUp = useCallback((e, videoSrc) => {
+  const handlePointerUp = useCallback((e, videoHref) => {
     isPointerDown.current = false;
     if (isDragging.current || swipeHandled.current) return;
     const dy = e.clientY - dragStartY.current;
     if (Math.abs(dy) > 15) return;
-    window.open(
-      `https://youtu.be/${videoSrc}`,
-      "_blank",
-      "noopener,noreferrer",
-    );
+    window.open(videoHref, "_blank", "noopener,noreferrer");
   }, []);
 
   const handlePointerMove = useCallback(
@@ -268,7 +270,7 @@ const VideoPage = () => {
             >
               {videos.map((video, index) => (
                 <div
-                  key={index}
+                  key={video.href}
                   className={`${styles.carouselSlide}${
                     index === selectedIndex
                       ? ` ${styles.carouselSlideActive}`
@@ -278,7 +280,7 @@ const VideoPage = () => {
                     ...getSlideStyle(index),
                     height: slideHeight,
                   }}
-                  onPointerUp={(e) => handlePointerUp(e, video.src)}
+                  onPointerUp={(e) => handlePointerUp(e, video.href)}
                 >
                   <div className={styles.videoCard}>
                     <img
@@ -309,7 +311,7 @@ const VideoPage = () => {
           <div className={styles.carouselDots} role="tablist">
             {videos.map((video, index) => (
               <button
-                key={video.src}
+                key={video.href}
                 type="button"
                 className={`${styles.carouselDot}${
                   index === selectedIndex ? ` ${styles.carouselDotActive}` : ""

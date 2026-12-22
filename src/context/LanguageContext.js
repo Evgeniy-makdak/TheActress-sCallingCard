@@ -32,6 +32,8 @@ export const translations = {
       prayer: '"Молитва" М.Цветаева',
       littleWitch:
         '"Маленькая ведьма" по мотивам О.Пройслера "Маленькая волшебница"',
+      seagulls:
+        '"Чайки" по мотивам Р.Баха "Чайка по имени Джонатан Ливингстон"',
     },
     resumePage: {
       education: "Образование:",
@@ -86,6 +88,8 @@ export const translations = {
       prayer: '"Prayer" by M. Tsvetaeva',
       littleWitch:
         '"The Little Witch" based on O. Preussler\'s "The Little Witch"',
+      seagulls:
+        '"The Seagulls" based on R. Bach\'s "Jonathan Livingston Seagull"',
     },
     resumePage: {
       education: "Education:",
