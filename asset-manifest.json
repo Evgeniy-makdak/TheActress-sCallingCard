@@ -1,23 +1,24 @@
 {
   "files": {
     "main.css": "./static/css/main.69320a1b.css",
-    "main.js": "./static/js/main.31d61591.js",
+    "main.js": "./static/js/main.e853817c.js",
     "static/media/mainphoto.png": "./static/media/mainphoto.a3b841c1c0572df9db66.png",
     "static/media/TheQueenOfSpades.jpg": "./static/media/TheQueenOfSpades.f346ceca0c330aa63828.jpg",
     "static/media/videoPage.jpg": "./static/media/videoPage.0ab66c47bbf335a79c57.jpg",
     "static/media/contacts.jpg": "./static/media/contacts.585bc8fca1c46c3009e9.jpg",
     "static/media/resume.jpg": "./static/media/resume.12b61abafe7607136e04.jpg",
     "static/media/byography.jpg": "./static/media/byography.4d9f67fc8c3ae0d9edb7.jpg",
+    "static/media/Chaiki.jpg": "./static/media/Chaiki.710e7106af2fb1a7a86f.jpg",
     "static/media/TheLittleWitch.jpg": "./static/media/TheLittleWitch.adcb2eec45944655a466.jpg",
     "static/media/portfolio.jpg": "./static/media/portfolio.8b3c7871d4e7f8e83275.jpg",
     "static/media/placesInSoty.jpg": "./static/media/placesInSoty.ff752305acbef1b8ab7f.jpg",
     "static/media/Prayer.jpg": "./static/media/Prayer.5e7d114092576e1169b7.jpg",
     "index.html": "./index.html",
     "main.69320a1b.css.map": "./static/css/main.69320a1b.css.map",
-    "main.31d61591.js.map": "./static/js/main.31d61591.js.map"
+    "main.e853817c.js.map": "./static/js/main.e853817c.js.map"
   },
   "entrypoints": [
     "static/css/main.69320a1b.css",
-    "static/js/main.31d61591.js"
+    "static/js/main.e853817c.js"
   ]
 }
