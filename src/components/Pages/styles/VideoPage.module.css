@@ -1,6 +1,7 @@
 .page {
   width: 100%;
   padding: 0 20px;
+  padding-bottom: calc(56px + env(safe-area-inset-bottom, 0px));
   position: relative;
   z-index: 2;
   display: flex;
@@ -33,12 +34,14 @@
   position: relative;
   width: 100%;
   height: calc(100vh - 220px);
+  height: calc(100dvh - 220px);
   min-height: 400px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 8px;
   overscroll-behavior: contain;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .carouselBtn {
@@ -112,6 +115,11 @@
   padding: 4px 0;
 }
 
+.carouselSlideActive .videoCard {
+  border-color: rgba(255, 255, 255, 0.55);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
 .videoCard {
   position: relative;
   display: flex;
@@ -163,6 +171,30 @@
   font-size: 13px;
 }
 
+.carouselDots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  padding: 2px 0 4px;
+}
+
+.carouselDot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.carouselDotActive {
+  background: #ebe5e5;
+  border-color: #ebe5e5;
+}
+
 @media only screen and (min-width: 320px) and (max-width: 576px) {
   .page {
     margin-top: 50px;
@@ -176,7 +208,8 @@
   }
   .carouselWrapper {
     height: calc(100vh - 160px);
-    max-height: calc(100vh - 160px);
+    height: calc(100dvh - 168px - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 168px - env(safe-area-inset-bottom, 0px));
     min-height: 320px;
     gap: 6px;
   }
@@ -217,7 +250,8 @@
     max-width: 100%;
   }
   .carouselWrapper {
-    max-height: calc(100vh - 180px);
+    height: calc(100dvh - 180px - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 180px - env(safe-area-inset-bottom, 0px));
   }
   .image {
     display: none;
@@ -235,7 +269,8 @@
     max-width: 100%;
   }
   .carouselWrapper {
-    max-height: calc(100vh - 200px);
+    height: calc(100dvh - 200px - env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - 200px - env(safe-area-inset-bottom, 0px));
   }
   .image {
     display: none;
@@ -252,7 +287,8 @@
     margin-right: 350px;
   }
   .carouselWrapper {
-    max-height: calc(100vh - 220px);
+    height: calc(100dvh - 220px);
+    max-height: calc(100dvh - 220px);
   }
 }
 
@@ -261,6 +297,7 @@
     margin-right: 400px;
   }
   .carouselWrapper {
-    max-height: calc(100vh - 240px);
+    height: calc(100dvh - 240px);
+    max-height: calc(100dvh - 240px);
   }
 }

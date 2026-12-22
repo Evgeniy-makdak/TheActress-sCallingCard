@@ -38,6 +38,9 @@ export const translations = {
       theaterDept: "Театральное отделение.",
       untilNow: "2025 г. - настоящее время.",
       years: "2018 г. - 2025 г.",
+      partAcademyLead:
+        "Летом 2026 года окончила базовый актёрский курс режиссёра Тани Вайнштейн в",
+      partAcademyName: "Part Academy",
     },
     biographyPage: {
       text: `Виктория родилась в 2009 году в Новосибирске.
@@ -54,7 +57,7 @@ export const translations = {
 Интересы Вики не ограничиваются театральной деятельностью. В течение двух лет она занималась бразильским джиу-джитсу в известной во всём мире школе `,
       gracieLink: '" Грейси-Барра "',
       text6:
-        ", прошла аттестацию на серо-белый пояс.\nУвлечение английским языком ...",
+        ", прошла аттестацию на серо-белый пояс.\nВиктория активно изучает на языковых курсах Английский язык и к текущему моменту имеет уровень B2-C1. С 2026 года начала изучение Немецкого языка.",
     },
     contactsPage: {
       text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur non laborum impedit, dicta porro recusandae incidunt fugit minima pariatur dignissimos et explicabo necessitatibus totam repellendus, soluta corrupti accusantium vero? Quibusdam repellat architecto maiores, necessitatibus perferendis nostrum atque.",
@@ -89,6 +92,9 @@ export const translations = {
       theaterDept: "Theater Department.",
       untilNow: "2025 - present.",
       years: "2018 - 2025",
+      partAcademyLead:
+        "In the summer of 2026, she completed a basic acting course led by director Tanya Weinstein at",
+      partAcademyName: "Part Academy",
     },
     biographyPage: {
       text: `Victoria was born in 2009 in Novosibirsk.
@@ -106,7 +112,7 @@ From an early age, she became interested in theater, performed at children's the
 Vika's interests are not limited to theatrical activities. For two years she practiced Brazilian jiu-jitsu at the world-famous `,
       gracieLink: '"Gracie Barra"',
       text6:
-        " school, and received her gray-white belt certification.\nPassion for the English language ...",
+        " school, and received her gray-white belt certification.\nVictoria actively studies English in language courses and currently has a B2-C1 level. Since 2026, she has begun studying German.",
     },
     contactsPage: {
       text: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur non laborum impedit, dicta porro recusandae incidunt fugit minima pariatur dignissimos et explicabo necessitatibus totam repellendus, soluta corrupti accusantium vero? Quibusdam repellat architecto maiores, necessitatibus perferendis nostrum atque.",

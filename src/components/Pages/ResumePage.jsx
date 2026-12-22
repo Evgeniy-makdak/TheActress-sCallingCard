@@ -37,6 +37,20 @@ const ResumePage = () => {
             <br /> {t.theaterDept}
           </article>
         </div>
+        <div className={styles.articleBorder}>
+          <article className={styles.article}>
+            {t.education} <br />
+            {t.partAcademyLead}{" "}
+            <a
+              href="https://partacademy.ru/courses/acting/start"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.partAcademyName}
+            </a>
+            .
+          </article>
+        </div>
       </p>
       <img
         src={resumeImage}
